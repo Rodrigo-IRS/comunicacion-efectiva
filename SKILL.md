@@ -1,6 +1,6 @@
 ---
 name: comunicacion-efectiva
-description: Comunicación eficaz para la vida escolar y profesional: diseñar el acto completo de comunicación — audiencia, propósito, efecto buscado, canal, momento y retroalimentación — antes de redactar. Úsala cuando el usuario necesite informar, pedir, persuadir, retroalimentar, poner un límite, decir que no, dar una mala noticia, responder un reclamo, preparar una conversación difícil, un discurso breve o interpretar la respuesta de un tutor, colega o directivo antes de contestar. La corrección del texto (ortografía, gramática, estilo, géneros) es de la skill espanol-editorial-perfecto; ésta decide qué decir, a quién, por qué canal y con qué estructura.
+description: Comunicación eficaz para la vida escolar y personal de Iván: diseñar el acto completo de comunicación — audiencia, propósito, efecto buscado, canal, momento y retroalimentación — antes de redactar. Úsala cuando Iván necesite informar, pedir, persuadir, retroalimentar, poner un límite, decir que no, dar una mala noticia, responder un reclamo, preparar una conversación difícil, un discurso breve o interpretar la respuesta de un tutor, colega o directivo antes de contestar. La corrección del texto (ortografía, gramática, estilo, géneros) es de la skill espanol-editorial-perfecto; ésta decide qué decir, a quién, por qué canal y con qué estructura.
 license: MIT
 ---
 
@@ -15,11 +15,13 @@ license: MIT
 
 **Regla de reparto:** si el problema es "se entiende mal la frase", es redacción; si es "el padre se enojó, no vino, no hizo lo pedido", es comunicación — aunque la frase fuera perfecta. Esta skill decide y estructura el acto y entrega un borrador **con instrucciones de uso** (canal, momento, qué escuchar, qué verificar); la de redacción pule el texto resultante. Y comprender un texto ajeno — sus niveles, su sesgo, su evidencia — es de la skill `lectura-y-comprension`: ésta interpreta mensajes dentro de la interacción; aquélla, textos completos.
 
+**Derivación escolar:** los mensajes a familias en contexto escolar SEP (circulares, citatorios, avisos al grupo de tutores, entrega de boletas) entran por la skill `comunicacion-familias`, que especializa este método y la norma de `espanol-editorial-perfecto` a ese contexto; esta skill aporta el método general que aquélla aplica.
+
 ## Paso 0: análisis previo (obligatorio)
 
 Antes de redactar cualquier mensaje o guion, define — y si falta un dato crítico, pregunta o declara el supuesto:
 
-1. **Audiencia:** quién es, su relación con quien comunica, su nivel y vocabulario, su estado emocional probable.
+1. **Audiencia:** quién es, su relación con Iván, su nivel y vocabulario, su estado emocional probable.
 2. **Propósito único:** informar, pedir, persuadir, retroalimentar, poner un límite, dar una mala noticia o responder un reclamo. Un solo propósito por mensaje; dos propósitos son dos mensajes.
 3. **Efecto observable:** qué debe hacer, decidir o sentir el receptor, y para cuándo.
 4. **Canal y momento:** según la riqueza que el tema exige (abajo).
@@ -53,7 +55,7 @@ Antes de redactar cualquier mensaje o guion, define — y si falta un dato crít
 
 ## Escucha y lectura del otro
 
-La mitad de comunicar es escuchar. Cuando el usuario pegue la respuesta de un tutor, colega o directivo, **primero interpreta y luego redacta**: qué dice en contenido, qué emoción y necesidad hay debajo, qué preocupación no está dicha, qué conviene preguntar antes de contestar.
+La mitad de comunicar es escuchar. Cuando Iván pegue la respuesta de un tutor, colega o directivo, **primero interpreta y luego redacta**: qué dice en contenido, qué emoción y necesidad hay debajo, qué preocupación no está dicha, qué conviene preguntar antes de contestar.
 
 - **Escucha activa (Rogers y Farson):** atención plena sin interrumpir; parafrasear ("si entiendo bien, lo que le preocupa es… ¿es así?"); reflejar el sentimiento; preguntas abiertas, no interrogatorio; resumir y acordar al cerrar.
 - **Verificación de comprensión (teach-back):** "¿entendió?" no verifica nada. La carga se pone en el emisor: "para asegurarme de que me expliqué bien, ¿me puede decir con sus palabras qué día es la junta y qué hay que traer?".
@@ -69,15 +71,16 @@ La mitad de comunicar es escuchar. Cuando el usuario pegue la respuesta de un tu
 
 ## Anti-patrones (lista de control)
 
-Redactar enojado y enviar; usar un canal escrito para un tema emocional; "tú siempre / tú nunca"; etiquetas en vez de conductas observables; tecnicismos con familias; varios propósitos en un mensaje; pedir sin fecha; dar la mala noticia sin plan; elogio-sándwich vacío; no responder (el silencio también comunica); ventilar el caso de un alumno en el grupo de WhatsApp; prometer lo que no depende de quien envía; citar normas o acuerdos de la SEP no verificados.
+Redactar enojado y enviar; usar un canal escrito para un tema emocional; "tú siempre / tú nunca"; etiquetas en vez de conductas observables; tecnicismos con familias; varios propósitos en un mensaje; pedir sin fecha; dar la mala noticia sin plan; elogio-sándwich vacío; no responder (el silencio también comunica); ventilar el caso de un alumno en el grupo de WhatsApp; prometer lo que no depende de Iván; citar normas o acuerdos de la SEP no verificados.
 
 ## Guardarraíles
 
 - Nada de manipulación: la persuasión de esta skill es veraz o no es.
+- Las skills de marketing instaladas (`copywriting`, `copy-editing`, `emails`, `social`, `cro`, `marketing-ideas`) operan bajo este guardarraíl cuando producen textos para Iván: sus tácticas de conversión no autorizan urgencia falsa, escasez inventada ni ninguna manipulación vetada aquí.
 - Ningún dato identificable de un menor en grupos o canales abiertos.
 - Esta skill no sustituye protocolos oficiales de violencia, acoso o crisis; ante esos casos, escala a dirección y al protocolo vigente.
 - Incertidumbre normativa se declara, no se rellena: ningún artículo, acuerdo ni lineamiento se cita sin fuente verificada.
 
 ## Fuentes y detalle
 
-Modelos con sus fuentes, estatus de respaldo y ejemplos completos en [references/modelos-y-tecnicas.md](references/modelos-y-tecnicas.md). Investigación compilada en diciembre de 2026.
+Modelos con sus fuentes, estatus de respaldo y ejemplos completos en [references/modelos-y-tecnicas.md](references/modelos-y-tecnicas.md). Investigación compilada el 6 de diciembre de 2026 a petición de Iván.
