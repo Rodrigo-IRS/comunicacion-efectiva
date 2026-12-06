@@ -13,7 +13,7 @@ license: MIT
 - **Redacción** (skill `espanol-editorial-perfecto`): el texto como producto — ortografía, gramática, estilo, lenguaje claro, género adecuado.
 - **Comunicación** (esta skill): el proceso completo — quién habla, a quién, con qué propósito, por qué canal, en qué contexto, con qué ruido, y cómo se verifica el efecto. Modelos de base: Shannon y Weaver (emisor, mensaje, canal, ruido, retroalimentación), Lasswell (quién dice qué, por qué canal, a quién, con qué efecto), Jakobson (las funciones del lenguaje) y Watzlawick ("es imposible no comunicar": todo mensaje tiene nivel de contenido y nivel de relación; el silencio también comunica).
 
-**Regla de reparto:** si el problema es "se entiende mal la frase", es redacción; si es "el padre se enojó, no vino, no hizo lo pedido", es comunicación — aunque la frase fuera perfecta. Esta skill decide y estructura el acto y entrega un borrador **con instrucciones de uso** (canal, momento, qué escuchar, qué verificar); la de redacción pule el texto resultante.
+**Regla de reparto:** si el problema es "se entiende mal la frase", es redacción; si es "el padre se enojó, no vino, no hizo lo pedido", es comunicación — aunque la frase fuera perfecta. Esta skill decide y estructura el acto y entrega un borrador **con instrucciones de uso** (canal, momento, qué escuchar, qué verificar); la de redacción pule el texto resultante. Y comprender un texto ajeno — sus niveles, su sesgo, su evidencia — es de la skill `lectura-y-comprension`: ésta interpreta mensajes dentro de la interacción; aquélla, textos completos.
 
 ## Paso 0: análisis previo (obligatorio)
 
