@@ -20,9 +20,11 @@ Esta skill trabaja antes y alrededor del texto:
 - `SKILL.md` — la skill: la diferencia redacción/comunicación, el análisis previo, la tabla de canales, las estructuras por objetivo, la escucha, la comunicación en la escuela, los anti-patrones y los guardarraíles.
 - `references/modelos-y-tecnicas.md` — los modelos con sus fuentes y su estatus de respaldo (teoría clásica, respaldo académico, práctica consolidada, respaldo limitado o mito): Shannon y Weaver, Lasswell, Jakobson, Watzlawick, escucha activa, riqueza de medios, asertividad, CNV, SBI, SPIKES, Aristóteles, Cialdini, oratoria, fuentes de la SEP y netiqueta.
 
-## Skill hermana
+## Skills hermanas
 
 La corrección del texto — ortografía, gramática, estilo, lenguaje claro y géneros administrativos — vive en [espanol-editorial-perfecto](https://github.com/Rodrigo-IRS/espanol-editorial-perfecto). Las dos se complementan con una regla de reparto: si el problema es la frase, es redacción; si el problema es la reacción del receptor, es comunicación.
+
+Y la creación musical con Suno vive en [suno-arquitecto-de-sonido](https://github.com/Rodrigo-IRS/suno-arquitecto-de-sonido), que usa esta skill en su fase de publicación: lanzar una canción es un acto de comunicación, con audiencia, propósito y efecto. El triángulo completo: la editorial cuida el texto, ésta diseña el acto, y la de Suno crea la canción.
 
 ## Instalación
 
